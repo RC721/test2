@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SPSS 25 操作复现讲义分页版，每次只展示一个章节，可用上一页和下一页切换。" />
+    <title>SPSS 25 分页讲义</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="chapter-panel" aria-label="章节导航">
+        <header class="brand-block">
+          <p class="eyebrow">SPSS 25 / Paged Notes</p>
+          <h1>操作复现讲义</h1>
+          <p>分页阅读版：每次只展示一个章节，通过目录或上一页 / 下一页切换。</p>
+        </header>
+        <div class="doc-list" id="chapterList"></div>
+      </aside>
+
+      <main class="reader" aria-live="polite">
+        <header class="reader-header">
+          <div>
+            <p class="eyebrow" id="pageSource">-</p>
+            <h2 id="pageTitle">-</h2>
+          </div>
+          <div class="page-count" id="pageCount">1 / 32</div>
+        </header>
+
+        <section class="page-window" id="pageWindow" tabindex="0">
+          <article class="markdown-body" id="pageContent"></article>
+        </section>
+
+        <footer class="pager-bar" aria-label="分页控制">
+          <button class="pager-button" id="prevPage" type="button">上一页</button>
+          <div class="progress-wrap" aria-hidden="true">
+            <div class="progress-track"><span id="progressBar"></span></div>
+            <span id="progressLabel">第 1 页</span>
+          </div>
+          <button class="pager-button pager-button--primary" id="nextPage" type="button">下一页</button>
+        </footer>
+      </main>
+    </div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
